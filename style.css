@@ -1,0 +1,793 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI,Arial,sans-serif;
+    background:#F4F1E8;
+}
+
+/* ================= Loading ================= */
+
+#loading{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    background:#0B5D3B;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    color:white;
+
+    z-index:9999;
+
+    transition:1s;
+
+}
+
+.loader{
+
+    width:80px;
+
+    height:80px;
+
+    border:8px solid rgba(255,255,255,.3);
+
+    border-top:8px solid gold;
+
+    border-radius:50%;
+
+    animation:putar 1s linear infinite;
+
+    margin-bottom:25px;
+
+}
+
+@keyframes putar{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ================= Cover ================= */
+
+#cover{
+
+
+position:relative;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+background:linear-gradient(
+180deg,
+#021B12 0%,
+#0B5D3B 45%,
+#147A53 100%
+);
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.cover-box{
+
+    background:rgba(255,255,255,.12);
+
+    padding:45px;
+
+    border-radius:20px;
+
+    width:90%;
+
+    max-width:700px;
+
+}
+
+.cover-box h1{
+
+    font-size:55px;
+
+    margin:20px 0;
+
+}
+
+.cover-box h2{
+
+    margin-bottom:20px;
+
+}
+
+.cover-box p{
+
+    line-height:30px;
+
+}
+
+.guest{
+
+    margin-top:30px;
+
+    background:rgba(255,255,255,.15);
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+.guest h2{
+
+    color:gold;
+
+    margin-top:10px;
+
+}
+
+button{
+
+    margin-top:35px;
+
+    padding:15px 35px;
+
+    font-size:18px;
+
+    background:gold;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+/* ================= Isi ================= */
+
+#content{
+
+    display:none;
+
+    padding:80px 25px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+#content h1{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+#content p{
+
+    line-height:32px;
+
+    text-align:center;
+
+}
+
+.profil{
+
+    margin-top:60px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+.profil h2{
+
+    color:#0B5D3B;
+
+    margin-bottom:20px;
+
+}
+
+.profil p{
+
+    text-align:justify;
+
+    margin-bottom:15px;
+
+}
+.logo{
+
+    width:140px;
+
+    height:140px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    background:white;
+
+    padding:10px;
+
+    box-shadow:0 0 20px rgba(255,215,0,.5);
+
+    animation:logoFloat 3s ease-in-out infinite;
+
+}
+
+@keyframes logoFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown{
+
+margin-top:70px;
+
+text-align:center;
+
+}
+
+.countdown h2{
+
+color:#0B5D3B;
+
+margin-bottom:35px;
+
+}
+
+.countdown-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.time{
+
+background:#0B5D3B;
+
+color:white;
+
+padding:25px;
+
+border-radius:15px;
+
+width:120px;
+
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+transition:.3s;
+
+}
+
+.time:hover{
+
+transform:translateY(-5px);
+
+}
+
+.time h1{
+
+font-size:40px;
+
+color:gold;
+
+}
+
+.time span{
+
+font-size:18px;
+
+}
+
+/* ================= INFORMASI ACARA ================= */
+
+.acara{
+
+margin-top:80px;
+
+}
+
+.acara h2{
+
+text-align:center;
+
+color:#0B5D3B;
+
+margin-bottom:40px;
+
+font-size:35px;
+
+}
+
+.card{
+
+background:white;
+
+padding:30px;
+
+margin-bottom:25px;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h3{
+
+color:#0B5D3B;
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+line-height:30px;
+
+}
+
+/* ================= MAPS ================= */
+
+.maps{
+
+margin-top:80px;
+
+text-align:center;
+
+}
+
+.maps h2{
+
+color:#0B5D3B;
+
+margin-bottom:20px;
+
+}
+
+.maps-frame{
+
+margin-top:20px;
+
+overflow:hidden;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.btnMaps{
+
+display:inline-block;
+
+margin-top:25px;
+
+padding:15px 35px;
+
+background:#0B5D3B;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.btnMaps:hover{
+
+background:#157347;
+
+}
+
+/* ================= SUSUNAN ================= */
+
+.susunan{
+
+margin-top:80px;
+
+}
+
+.susunan h2{
+
+text-align:center;
+
+color:#0B5D3B;
+
+margin-bottom:40px;
+
+}
+
+.timeline{
+
+max-width:700px;
+
+margin:auto;
+
+}
+
+.item{
+
+background:white;
+
+padding:25px;
+
+margin-bottom:20px;
+
+border-left:6px solid gold;
+
+border-radius:12px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+.item:hover{
+
+transform:translateX(8px);
+
+}
+
+.item h3{
+
+color:#0B5D3B;
+
+margin-bottom:10px;
+
+}
+
+/* ================= GALERI ================= */
+
+.gallery{
+
+margin-top:90px;
+
+text-align:center;
+
+}
+
+.gallery h2{
+
+color:#0B5D3B;
+
+margin-bottom:40px;
+
+}
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.gallery-grid img{
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+cursor:pointer;
+
+transition:.4s;
+
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+.gallery-grid img:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ================= LIGHTBOX ================= */
+
+#lightbox{
+
+display:none;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.9);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+}
+
+#lightbox img{
+
+max-width:90%;
+
+max-height:90%;
+
+border-radius:10px;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+margin-top:100px;
+
+background:#0B5D3B;
+
+color:white;
+
+padding:50px;
+
+text-align:center;
+
+}
+
+footer h2{
+
+margin-bottom:20px;
+
+}
+
+footer p{
+
+line-height:30px;
+
+}   
+
+/* ================= MOON ================= */
+
+.moon{
+
+position:absolute;
+
+top:70px;
+
+right:90px;
+
+width:120px;
+
+height:120px;
+
+background:#FFF6C9;
+
+border-radius:50%;
+
+box-shadow:
+
+0 0 40px #FFD700,
+
+0 0 80px rgba(255,215,0,.5);
+
+}
+
+.moon::after{
+
+content:"";
+
+position:absolute;
+
+top:-5px;
+
+left:28px;
+
+width:120px;
+
+height:120px;
+
+background:#0B5D3B;
+
+border-radius:50%;
+
+}
+
+/* ================= STARS ================= */
+
+.stars{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background-image:
+
+radial-gradient(white 2px, transparent 2px),
+
+radial-gradient(gold 2px, transparent 2px),
+
+radial-gradient(white 1px, transparent 1px);
+
+background-size:
+
+180px 180px,
+
+250px 250px,
+
+120px 120px;
+
+animation:starsMove 40s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes starsMove{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-250px);
+
+}
+
+}
+
+/* ================= MOSQUE ================= */
+
+.mosque{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+height:180px;
+
+background:url("assets/img/mosque.png") center bottom no-repeat;
+
+background-size:cover;
+
+opacity:.25;
+
+pointer-events:none;
+
+}
+
+/* ================= ORNAMEN ================= */
+
+.ornamen{
+
+position:absolute;
+
+font-size:80px;
+
+color:rgba(255,215,0,.18);
+
+animation:float 5s ease-in-out infinite;
+
+z-index:1;
+
+}
+
+.kiri{
+
+left:50px;
+
+top:140px;
+
+}
+
+.kanan{
+
+right:60px;
+
+bottom:180px;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
